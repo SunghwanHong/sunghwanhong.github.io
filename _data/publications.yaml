@@ -1,4 +1,49 @@
 papers:
+  - title: "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstructions"
+    year: "2027"
+    authors: "Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, <b><u>Sunghwan Hong</u></b>, Marc Pollefeys"
+    venue: "ICLR 2027"
+    selected: y
+    
+  - title: "Learning the 4D World through Point Trajectory Forecasting"
+    image: "/assets/publications/thumbs/vpm.jpg"
+    authors: "Byungwoo Jeon*, <b><u>Sunghwan Hong*</u></b>, Dohyeon Kim, Jonghoon Lee, Jungwoo Park, Inhee Lee, Doosan Baek, Jinil Kim, Taehyun Lim, Hanbyul Joo, Marc Pollefeys, Saining Xie, Jinwoo Shin"
+    venue: "ICLR 2027"
+    paper_pdf: "https://arxiv.org/abs/2610.28594"
+    code: "https://rootyjeon.github.io/video-point-model/"
+    selected: y
+    
+  - title: "DeskForge: Dense Supervision from Desktop Environments for Computer‑Use Agents"
+    image: "/assets/publications/thumbs/deskforge.jpg"
+    authors: "A. Said Gurbuz, Ahmed Nassar, <b><u>Sunghwan Hong</u></b>, Marc Pollefeys, Peter W. J. Staar"
+    venue: "ICLR 2027"
+    paper_pdf: "https://arxiv.org/abs/2610.02320"
+    code: "https://saidgurbuz.github.io/deskforge/"
+    selected: y
+
+  - title: "ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning"
+    image: "/assets/publications/thumbs/chrono.jpg"
+    authors: "Chenyangguang Zhang, Malgorzata Gwiazda, Guanlong Jiao, Yuanchen Ju, Federico Tombari, Koushil Sreenath, Marc Pollefeys, <b><u>Sunghwan Hong&dagger;</u></b>"
+    venue: "ICLR 2027"
+    paper_pdf: "https://arxiv.org/abs/2609.39665"
+    selected: y
+
+  - title: "ZipSplat: Fewer Gaussians, Better Splats"
+    image: "/assets/publications/thumbs/zipsplat.jpg"
+    authors: "Alexander Veicht, <b><u>Sunghwan Hong&dagger;</u></b>, Dániel Baráth, Marc Pollefeys"
+    venue: "ICLR 2027"
+    paper_pdf: "https://arxiv.org/abs/2606.05102"
+    code: "https://veichta.com/zipsplat/"
+    selected: y
+    
+  - title: "GHOST: Geometric Human Out-of-sync Spatio-Temporal Reconstruction"
+    image: "/assets/publications/thumbs/ghost.jpg"
+    authors: "Tommaso Nanni, Marc Pollefeys, <b><u>Sunghwan Hong&dagger;</u></b>"
+    venue: "3DV 2027"
+    paper_pdf: "https://arxiv.org/abs/2612.17681"
+    code: "https://tommasonanni.github.io/GHOST_release/"
+    selected: y
+
   - title: "No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos"
     year: "2026"
     image: "/assets/publications/thumbs/nopo4d.jpg"
@@ -111,14 +156,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2606.17046"
     code: "https://arxiv.org/abs/2606.17046"
     selected: y
-
-  - title: "Learning the 4D World through Point Trajectory Forecasting"
-    image: "/assets/publications/thumbs/vpm.jpg"
-    authors: "Byungwoo Jeon*, <b><u>Sunghwan Hong*</u></b>, Dohyeon Kim, Jonghoon Lee, Jungwoo Park, Inhee Lee, Doosan Baek, Jinil Kim, Taehyun Lim, Hanbyul Joo, Marc Pollefeys, Saining Xie, Jinwoo Shin"
-    venue: "Arxiv 2026"
-    paper_pdf: "https://arxiv.org/abs/2610.28594"
-    code: "https://rootyjeon.github.io/video-point-model/"
-    selected: y
   
   - title: "GeoFix: Geometry Fixing for 4D Consistent Generation"
     image: "/assets/publications/thumbs/geofix.jpg"
@@ -127,21 +164,6 @@ papers:
     paper_pdf: "https://arxiv.org/pdf/2610.14293"
     code: "https://yeobinhong.github.io/GeoFix/"
     selected: y
-
-  - title: "DeskForge: Dense Supervision from Desktop Environments for Computer‑Use Agents"
-    image: "/assets/publications/thumbs/deskforge.jpg"
-    authors: "A. Said Gurbuz, Ahmed Nassar, <b><u>Sunghwan Hong</u></b>, Marc Pollefeys, Peter W. J. Staar"
-    venue: "Arxiv 2026"
-    paper_pdf: "https://arxiv.org/abs/2610.02320"
-    code: "https://saidgurbuz.github.io/deskforge/"
-    selected: y
-
-  - title: "ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning"
-    image: "/assets/publications/thumbs/chrono.jpg"
-    authors: "Chenyangguang Zhang, Malgorzata Gwiazda, Guanlong Jiao, Yuanchen Ju, Federico Tombari, Koushil Sreenath, Marc Pollefeys, <b><u>Sunghwan Hong&dagger;</u></b>"
-    venue: "Arxiv 2026"
-    paper_pdf: "https://arxiv.org/abs/2609.39665"
-    selected: y
   
   - title: "Geometric Action Model for Robot Policy Learning"
     image: "/assets/publications/thumbs/gam.jpg"
@@ -149,14 +171,6 @@ papers:
     venue: "Arxiv 2026"
     paper_pdf: "https://arxiv.org/pdf/2606.17046"
     code: "https://cvlab-kaist.github.io/Geometric-Action-Model/"
-    selected: y
-  
-  - title: "ZipSplat: Fewer Gaussians, Better Splats"
-    image: "/assets/publications/thumbs/zipsplat.jpg"
-    authors: "Alexander Veicht, <b><u>Sunghwan Hong&dagger;</u></b>, Dániel Baráth, Marc Pollefeys"
-    venue: "Arxiv 2026"
-    paper_pdf: "https://arxiv.org/abs/2606.05102"
-    code: "https://veichta.com/zipsplat/"
     selected: y
   
   - title: "Learning Global Motion with Compact Gaussians for Feed-Forward 4D Reconstruction"
