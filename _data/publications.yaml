@@ -44,6 +44,22 @@ papers:
     code: "https://tommasonanni.github.io/GHOST_release/"
     selected: y
 
+  - title: "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners"
+    image: "/assets/publications/thumbs/collaparte.jpg"
+    authors: "Hyeongmin Lee, Seonghu Jeon, <b><u>Sunghwan Hong</u></b>, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee"
+    venue: "Arxiv 2027"
+    paper_pdf: "https://arxiv.org/abs/2612.17541"
+    code: "https://worv-ai.github.io/collaparte/"
+    selected: y
+    
+  - title: "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval"
+    image: "/assets/publications/thumbs/rememsplat.jpg"
+    authors: "Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung, <b><u>Sunghwan Hong</u></b>, Takuya Narihira, Kazumi Fukuda, Donghwan Shin, Yuki Mitsufuji, Seungryong Kim"
+    venue: "Arxiv 2027"
+    paper_pdf: "https://arxiv.org/abs/2612.17335"
+    code: "https://cvlab-kaist.github.io/ReMemSplat/"
+    selected: y
+
   - title: "No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos"
     year: "2026"
     image: "/assets/publications/thumbs/nopo4d.jpg"
