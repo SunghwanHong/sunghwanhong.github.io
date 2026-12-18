@@ -60,6 +60,21 @@ papers:
     code: "https://cvlab-kaist.github.io/ReMemSplat/"
     selected: y
 
+  - title: "Déjà-Events: Multi-view 3D Geometry with Event Cameras via Sparsity-Aware Adaptive Gating"
+    image: "/assets/publications/thumbs/dejaevent.jpg"
+    authors: "Arda Cinar Demirtas, Pablo Varela Bernal, Marc Pollefeys, <b><u>Sunghwan Hong&dagger;</u></b>"
+    venue: "Arxiv 2027"
+    paper_pdf: "https://arxiv.org/abs/2611.21302"
+    selected: y
+    
+  - title: "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+    image: "/assets/publications/thumbs/cooke.jpg"
+    authors: "Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim, Junsu Kim, MinSeo Kim, Jiwon Kang, Junhyeok Choi, Suhwan Choi, Jaeyoon Jung, Woojin Cheong, Jaeeun Lee, Kyochul Jang, Jisang Han, Hyeongmin Lee, Yuke Zhu, Danfei Xu, Jiajun Wu, Marc Pollefeys, <b><u>Sunghwan Hong&dagger;</u></b>, Youngjae Yu&dagger;, Seungryong Kim&dagger;, Yunsung Lee&dagger;"
+    venue: "Arxiv 2027"
+    paper_pdf: "https://arxiv.org/abs/2612.27404"
+    code: "https://worv-ai.github.io/COOK-E/"
+    selected: y
+  
   - title: "No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos"
     year: "2026"
     image: "/assets/publications/thumbs/nopo4d.jpg"
