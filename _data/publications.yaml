@@ -74,6 +74,14 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2612.27404"
     code: "https://worv-ai.github.io/COOK-E/"
     selected: y
+
+  - title: "Unifying Memory and Exploration for Long-Term Robot Navigation"
+    image: "/assets/publications/thumbs/memfrontier.jpg"
+    authors: "Xander Yap, Boyang Sun, Esteban Padilla-Cerdio, <b><u>Sunghwan Hong</u></b>, Marc Pollefeys, Hermann Blum, Zuria Bauer"
+    venue: "Arxiv 2027"
+    paper_pdf: "https://arxiv.org/pdf/2612.26544"
+    code: "https://xanderyap.com/memfrontier/"
+    selected: y
   
   - title: "No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos"
     year: "2026"
